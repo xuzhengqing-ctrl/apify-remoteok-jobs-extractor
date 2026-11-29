@@ -1,0 +1,24 @@
+{
+  "actorSpecification": 1,
+  "title": "RemoteOK Job Listings",
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "position",
+          "company",
+          "location",
+          "salaryMin",
+          "salaryMax",
+          "tagsSummary",
+          "postedDate",
+          "jobUrl"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "RemoteOK Remote Jobs Extractor Output",
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "RemoteOK Job Listings",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

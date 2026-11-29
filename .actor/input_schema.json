@@ -1,0 +1,61 @@
+{
+  "title": "RemoteOK Remote Jobs Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keyword": {
+      "title": "Search Keyword (Optional)",
+      "type": "string",
+      "description": "Optional keyword to match in job title, company, tags, or description (e.g., AI, Python, Senior, Sales).",
+      "editor": "textfield",
+      "default": ""
+    },
+    "tags": {
+      "title": "Skill or Category Tags (Optional)",
+      "type": "array",
+      "description": "Optional list of tags to filter by (matches jobs containing any listed tag, e.g., python, react, devops, marketing).",
+      "editor": "stringList",
+      "default": []
+    },
+    "location": {
+      "title": "Location Filter (Optional)",
+      "type": "string",
+      "description": "Optional location restriction filter (e.g., Worldwide, US, Europe, Remote).",
+      "editor": "textfield",
+      "default": ""
+    },
+    "minSalary": {
+      "title": "Minimum Annual Salary (USD)",
+      "type": "integer",
+      "description": "Filter out jobs with disclosed salary below this USD amount (0 for no limit).",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0
+    },
+    "daysBack": {
+      "title": "Posted Within Last N Days",
+      "type": "integer",
+      "description": "Only return jobs posted within the last N days (0 for all available listings).",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 365
+    },
+    "includeDescription": {
+      "title": "Include Cleaned Job Description",
+      "type": "boolean",
+      "description": "Include plain-text cleaned job descriptions for each posting.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "maxItems": {
+      "title": "Maximum Jobs to Extract",
+      "type": "integer",
+      "description": "Maximum number of remote job records to output.",
+      "editor": "number",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 2000
+    }
+  }
+}
